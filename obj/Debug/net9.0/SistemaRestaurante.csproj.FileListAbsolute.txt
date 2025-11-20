@@ -1,0 +1,14 @@
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\bin\Debug\net9.0\SistemaRestaurante.exe
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\bin\Debug\net9.0\SistemaRestaurante.deps.json
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\bin\Debug\net9.0\SistemaRestaurante.runtimeconfig.json
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\bin\Debug\net9.0\SistemaRestaurante.dll
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\bin\Debug\net9.0\SistemaRestaurante.pdb
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.AssemblyInfoInputs.cache
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.AssemblyInfo.cs
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.csproj.CoreCompileInputs.cache
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.dll
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\refint\SistemaRestaurante.dll
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.pdb
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\SistemaRestaurante.genruntimeconfig.cache
+C:\Users\lhern\Desktop\proyecto\SistemaRestaurante\obj\Debug\net9.0\ref\SistemaRestaurante.dll
